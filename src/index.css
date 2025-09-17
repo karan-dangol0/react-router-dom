@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.active{
+    color: red;
+    font-weight: bold;
+}
